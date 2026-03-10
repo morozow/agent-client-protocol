@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.11.2](https://github.com/agentclientprotocol/agent-client-protocol/compare/v0.11.1...v0.11.2) - 2026-03-10
+
+### Other
+
+- Update ecosystem docs for new clients and libraries ([#715](https://github.com/agentclientprotocol/agent-client-protocol/pull/715))
+
 ## [0.11.1](https://github.com/agentclientprotocol/agent-client-protocol/compare/v0.11.0...v0.11.1) - 2026-03-09
 
 ### Added
